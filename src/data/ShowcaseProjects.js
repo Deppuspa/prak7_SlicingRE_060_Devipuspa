@@ -1,3 +1,7 @@
+import React from "react";
+import Hero from "../assets/Hero.png";
+import teamPembuat from "../assets/teamPembuat.png";
+
 export const ShowcaseProjects = [
   {
     id: 1,
@@ -8,21 +12,21 @@ export const ShowcaseProjects = [
         {
             name: "Budi Santoso",
             role: "Frontend Developer",
-            avatar: "src/assets/teamPembuat.png",
+            avatar: teamPembuat,
         },
         {
             name: "Rudi Santoso",
             role: "Frontend Developer",
-            avatar: "src/assets/teamPembuat.png",
+            avatar: teamPembuat,
         },
         {
             name: "Andi Santoso",
             role: "Frontend Developer",
-            avatar: "src/assets/teamPembuat.png",
+            avatar: teamPembuat,
         },
         ],
 
-    image: "src/assets/Hero.png",
+    image: Hero,
     liveDemo: "#"
   },
   {
@@ -34,21 +38,21 @@ export const ShowcaseProjects = [
       {
         name: "Budi Santoso",
         role: "Frontend Developer",
-        avatar: "src/assets/teamPembuat.png",
+        avatar: teamPembuat,
       },
       {
         name: "Rudi Santoso",
         role: "Frontend Developer",
-        avatar: "src/assets/teamPembuat.png",
+        avatar: teamPembuat,
       },
       {
         name: "Andi Santoso",
         role: "Frontend Developer",
-        avatar: "src/assets/teamPembuat.png",
+        avatar: teamPembuat,
       },
     ],
 
-    image: "src/assets/Hero.png",
+    image: Hero,
     liveDemo: "#"
   },
   {
@@ -60,21 +64,21 @@ export const ShowcaseProjects = [
       {
         name: "Budi Santoso",
         role: "Frontend Developer",
-        avatar: "src/assets/teamPembuat.png",
+        avatar: teamPembuat,
       },
       {
         name: "Rudi Santoso",
         role: "Frontend Developer",
-        avatar: "src/assets/teamPembuat.png",
+        avatar: teamPembuat,
       },
       {
         name: "Andi Santoso",
         role: "Frontend Developer",
-        avatar: "src/assets/teamPembuat.png",
+        avatar: teamPembuat,
       },
     ],
 
-    image: "src/assets/Hero.png",
+    image: Hero,
     liveDemo: "#"
   },
 ];
